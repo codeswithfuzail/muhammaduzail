@@ -304,7 +304,7 @@ export default function Portfolio() {
             <div className="loader-scenery" aria-hidden="true"><i /><i /><i /><span /></div>
             <div className="loading-emblem">
               <span className="loading-ring" aria-hidden="true" />
-              <BrandLogo className="loading-logo" sizes="(max-width: 640px) 72px, 82px" priority />
+              <BrandLogo className="loading-logo" sizes="90px" priority />
             </div>
             <div className="loading-wordmark"><BrandLogo className="loading-wordmark-logo" sizes="27px" /><span>MUHAMMAD FUZAIL</span></div>
             <span className="loading-label">Loading...</span>
@@ -317,7 +317,7 @@ export default function Portfolio() {
       <header className="site-header">
         <div className="nav-wrap">
           <a className="brand" href="#home" aria-label="Muhammad Fuzail home">
-            <BrandLogo priority />
+            <BrandLogo sizes="54px" priority />
             <span className="brand-name">Muhammad Fuzail</span>
           </a>
           <nav className={`main-nav${menuOpen ? " is-open" : ""}`} aria-label="Main navigation">
@@ -494,7 +494,7 @@ export default function Portfolio() {
 
       <footer className="site-footer">
         <Reveal className="footer-inner section-wrap">
-          <div className="footer-intro"><a className="brand footer-brand" href="#home" aria-label="Muhammad Fuzail home"><BrandLogo sizes="37px" /><span className="brand-name">Muhammad Fuzail</span></a><p>Student and developer in training, learning through study and personal projects.</p></div>
+          <div className="footer-intro"><a className="brand footer-brand" href="#home" aria-label="Muhammad Fuzail home"><BrandLogo sizes="44px" /><span className="brand-name">Muhammad Fuzail</span></a><p>Student and developer in training, learning through study and personal projects.</p></div>
           <div className="footer-column"><h3>Explore</h3><nav aria-label="Footer navigation">{links.map(([label, id]) => <a href={`#${id}`} key={id}>{label === "Journey" ? "Education / Journey" : label}</a>)}</nav></div>
           <div className="footer-column footer-contact"><h3>Get in touch</h3><a href="mailto:muhammadfuzailfurqan@gmail.com">muhammadfuzailfurqan@gmail.com</a><a href="https://wa.me/923313883153" target="_blank" rel="noreferrer">WhatsApp · 03313883153</a></div>
           <div className="footer-column footer-social-column"><h3>Social links</h3><a className="footer-social-link" href="https://github.com/codeswithfuzail" target="_blank" rel="noreferrer"><span className="footer-social-icon"><Icon name="github" size={17} /></span><span>GitHub</span><Icon name="arrow" size={14} /></a><a className="footer-social-link" href="https://www.linkedin.com/in/muhammad-fuzail-73221a439/" target="_blank" rel="noreferrer"><span className="footer-social-icon"><Icon name="linkedin" size={17} /></span><span>LinkedIn</span><Icon name="arrow" size={14} /></a></div>
