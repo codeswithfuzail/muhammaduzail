@@ -695,3 +695,18 @@ body { color: #fff8f1; background: #08090b; }
 .site-shell .contact-section .contact-links > a > svg:last-child,
 .site-shell .contact-section .contact-social-links a svg { color: #ff9224; }
 .site-shell .experience-panel h2 { color: #fff; }
+.journey-single-grid { grid-template-columns: minmax(0, 1fr); }
+.journey-single-grid::before { display: none; }
+.journey-fullstack { display: grid; gap: 20px; min-height: 0; padding: clamp(22px, 3vw, 32px); }
+.journey-fullstack-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.journey-fullstack-heading h3 { margin: 14px 0 8px; color: #fff; font-size: clamp(20px, 2.4vw, 27px); }
+.journey-fullstack-heading p { margin: 0; color: #eee7e0; font-size: 12px; line-height: 1.7; }
+.journey-tool-list { display: flex; flex-wrap: wrap; gap: 9px; }
+.journey-tool { display: inline-flex; align-items: center; min-height: 34px; padding: 7px 11px; border: 1px solid rgba(255,132,20,.3); border-radius: 999px; background: #242528; color: #fff; font-size: 11px; font-weight: 650; }
+.journey-fullstack .journey-stage-status { width: max-content; }
+@media (max-width: 480px) {
+  .journey-fullstack { gap: 16px; padding: 19px; }
+  .journey-fullstack-heading { gap: 12px; }
+  .journey-tool-list { gap: 7px; }
+  .journey-tool { min-height: 31px; padding: 6px 9px; font-size: 10px; }
+}

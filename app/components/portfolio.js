@@ -39,7 +39,7 @@ const projects = [
   },
 ];
 
-const learningStages = ["HTML", "CSS", "Bootstrap", "JavaScript", "APIs", "Firebase", "Supabase", "Node.js", "Express.js", "MongoDB", "React.js", "Full-Stack Development"];
+const learningJourneyTools = ["HTML", "CSS", "JavaScript", "Bootstrap", "Tailwind CSS", "Material UI", "React", "APIs", "Node.js", "Express.js", "Firebase", "Supabase", "MongoDB", "Redis"];
 
 function Icon({ name, size = 18, strokeWidth = 1.8 }) {
   const common = {
@@ -426,18 +426,20 @@ export default function Portfolio() {
         </section>
 
         <section className="journey-section section-wrap section-pad" id="journey">
-          <Reveal className="section-heading section-heading-row"><div><p className="eyebrow">SAYLANI MASS IT TRAINING</p><h2>My learning <span className="text-gradient">journey.</span></h2></div><p className="section-intro">The web development learning path I’ve completed, from core markup through full-stack application development.</p></Reveal>
-          <div className="journey-stage-grid">
-            {learningStages.map((stage, index) => (
-              <Reveal className="journey-stage" key={stage} delay={index * 0.025}>
-                <span className="journey-stage-number">{String(index + 1).padStart(2, "0")}</span>
+          <Reveal className="section-heading section-heading-row"><div><p className="eyebrow">FULL STACK WEB DEVELOPMENT</p><h2>My learning <span className="text-gradient">journey.</span></h2></div><p className="section-intro">One learning journey for my full-stack course. I can add separate journey cards as I learn more.</p></Reveal>
+          <div className="journey-stage-grid journey-single-grid">
+            <Reveal className="journey-stage journey-fullstack">
+              <div className="journey-fullstack-heading">
+                <div><span className="journey-stage-number">01 · SAYLANI MASS IT TRAINING</span><h3>Full Stack Web Developer</h3><p>Course completed through coursework and practical learning.</p></div>
                 <span className="journey-stage-check"><Icon name="check" size={13} /></span>
-                <h3>{stage}</h3>
-                <span className="journey-stage-status">Completed</span>
-              </Reveal>
-            ))}
+              </div>
+              <div className="journey-tool-list" aria-label="Technologies covered in the learning journey">
+                {learningJourneyTools.map((tool) => <span className="journey-tool" key={tool}>{tool}</span>)}
+              </div>
+              <span className="journey-stage-status">Course completed</span>
+            </Reveal>
           </div>
-          <p className="journey-note">Learning completed through study and practice. No certificate is claimed here.</p>
+          <p className="journey-note">Future learning journeys can be added as separate cards.</p>
         </section>
 
         <section className="education-section section-wrap section-pad" id="education">
@@ -445,9 +447,9 @@ export default function Portfolio() {
           <div className="education-grid">
             <Reveal className="education-card" direction="left"><span className="education-kicker">2026 · COMPLETED</span><h3>Class 10</h3><p>Grade A · Sindh Board</p><p>Central Model Secondary School</p></Reveal>
             <Reveal className="education-card" delay={0.06}><span className="education-kicker">IN PROGRESS</span><h3>Intermediate Pre-Engineering · Class 11</h3><p>Government PCHS College</p></Reveal>
-            <Reveal className="education-card" delay={0.12} direction="right"><span className="education-kicker">ADDITIONAL LEARNING</span><h3>Hifz-e-Quran</h3><p>Completed in 2023 · Noor-e-Ghaus-e-Azam Academy</p></Reveal>
+            <Reveal className="education-card" delay={0.12} direction="right"><span className="education-kicker">ADDITIONAL LEARNING</span><h3>Hifz-e-Quran</h3><p>Completed in 2023 · Dawat-e-Islami</p><p>Madrasah Khazain-ul-Irfan</p></Reveal>
             <Reveal className="education-card" delay={0.18} direction="left"><span className="education-kicker">2026 · COMPLETED</span><h3>First Year Alim Course</h3><p>Noor-e-Ghaus-e-Azam Academy</p></Reveal>
-            <Reveal className="education-card education-card-wide" delay={0.24} direction="right"><span className="education-kicker">TECHNICAL TRAINING</span><h3>Saylani Mass IT Training</h3><p>Full-stack web development learning journey, completed through coursework and practical learning.</p></Reveal>
+            <Reveal className="education-card education-card-wide" delay={0.24} direction="right"><span className="education-kicker">TECHNICAL TRAINING</span><h3>Full Stack Web Development Course</h3><p>Completed through Saylani Mass IT Training.</p></Reveal>
           </div>
         </section>
 
